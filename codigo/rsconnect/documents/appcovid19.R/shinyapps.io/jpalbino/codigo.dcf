@@ -1,0 +1,13 @@
+name: codigo
+title: codigo
+username: jpalbino
+account: jpalbino
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15310836
+bundleId: 10840554
+url: https://jpalbino.shinyapps.io/codigo/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: analise_exploratoria_faac.R|app.R|app2.R|importacao_dados_.R|interpretacao.R|rascunhos.R
